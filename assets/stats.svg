@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="398" viewBox="0 0 896 398" font-family="Segoe UI,Arial,sans-serif">
+<rect x="1" y="7" width="440" height="185" rx="11" fill="#100e1d" stroke="#362c50"/>
+<text x="21" y="36" text-anchor="start" font-size="16" fill="#d4c9f4" font-weight="600">Night Owl</text>
+<text x="21" y="74" text-anchor="start" font-size="29" fill="#f3efff" font-weight="600">04:00</text>
+<text x="420" y="71" text-anchor="end" font-size="13" fill="#b6adc9" font-weight="400">peak commit hour · UTC+4</text>
+<rect x="22.0" y="148" width="10" height="3" rx="3" fill="#382e52" stroke="none"/>
+<rect x="38.8" y="142" width="10" height="9" rx="3" fill="#aa91ff" stroke="none"/>
+<rect x="55.6" y="148" width="10" height="3" rx="3" fill="#382e52" stroke="none"/>
+<rect x="72.4" y="148" width="10" height="3" rx="3" fill="#382e52" stroke="none"/>
+<rect x="89.2" y="91" width="10" height="60" rx="3" fill="#d8caff" stroke="none"/>
+<rect x="106.0" y="148" width="10" height="3" rx="3" fill="#382e52" stroke="none"/>
+<rect x="122.80000000000001" y="148" width="10" height="3" rx="3" fill="#382e52" stroke="none"/>
+<rect x="139.60000000000002" y="148" width="10" height="3" rx="3" fill="#382e52" stroke="none"/>
+<rect x="156.4" y="148" width="10" height="3" rx="3" fill="#382e52" stroke="none"/>
+<rect x="173.20000000000002" y="142" width="10" height="9" rx="3" fill="#aa91ff" stroke="none"/>
+<rect x="190.0" y="148" width="10" height="3" rx="3" fill="#382e52" stroke="none"/>
+<rect x="206.8" y="148" width="10" height="3" rx="3" fill="#382e52" stroke="none"/>
+<rect x="223.60000000000002" y="148" width="10" height="3" rx="3" fill="#382e52" stroke="none"/>
+<rect x="240.4" y="142" width="10" height="9" rx="3" fill="#aa91ff" stroke="none"/>
+<rect x="257.20000000000005" y="142" width="10" height="9" rx="3" fill="#aa91ff" stroke="none"/>
+<rect x="274.0" y="148" width="10" height="3" rx="3" fill="#382e52" stroke="none"/>
+<rect x="290.8" y="148" width="10" height="3" rx="3" fill="#382e52" stroke="none"/>
+<rect x="307.6" y="148" width="10" height="3" rx="3" fill="#382e52" stroke="none"/>
+<rect x="324.40000000000003" y="125" width="10" height="26" rx="3" fill="#aa91ff" stroke="none"/>
+<rect x="341.2" y="148" width="10" height="3" rx="3" fill="#382e52" stroke="none"/>
+<rect x="358.0" y="142" width="10" height="9" rx="3" fill="#aa91ff" stroke="none"/>
+<rect x="374.8" y="100" width="10" height="51" rx="3" fill="#aa91ff" stroke="none"/>
+<rect x="391.6" y="108" width="10" height="43" rx="3" fill="#aa91ff" stroke="none"/>
+<rect x="408.40000000000003" y="125" width="10" height="26" rx="3" fill="#aa91ff" stroke="none"/>
+<text x="27.0" y="174" text-anchor="middle" font-size="12" fill="#b6adc9" font-weight="400">00</text>
+<text x="127.80000000000001" y="174" text-anchor="middle" font-size="12" fill="#b6adc9" font-weight="400">06</text>
+<text x="228.60000000000002" y="174" text-anchor="middle" font-size="12" fill="#b6adc9" font-weight="400">12</text>
+<text x="329.40000000000003" y="174" text-anchor="middle" font-size="12" fill="#b6adc9" font-weight="400">18</text>
+<text x="413.40000000000003" y="174" text-anchor="middle" font-size="12" fill="#b6adc9" font-weight="400">23</text>
+<rect x="455" y="7" width="440" height="185" rx="11" fill="#100e1d" stroke="#362c50"/>
+<text x="475" y="36" text-anchor="start" font-size="16" fill="#d4c9f4" font-weight="600">Languages</text>
+<text x="475" y="74" text-anchor="start" font-size="29" fill="#f3efff" font-weight="600">1</text>
+<text x="874" y="71" text-anchor="end" font-size="13" fill="#b6adc9" font-weight="400">public code · bytes</text>
+<rect x="476" y="102" width="395.0" height="12" rx="3" fill="#aa91ff" stroke="none"/>
+<rect x="476" y="133" width="8" height="8" rx="4" fill="#aa91ff" stroke="none"/>
+<text x="491" y="142" text-anchor="start" font-size="14" fill="#b6adc9" font-weight="400">Python</text>
+<text x="661" y="142" text-anchor="end" font-size="14" fill="#f3efff" font-weight="500">100%</text>
+<rect x="1" y="206" width="440" height="185" rx="11" fill="#100e1d" stroke="#362c50"/>
+<text x="21" y="235" text-anchor="start" font-size="16" fill="#d4c9f4" font-weight="600">Git Pulse</text>
+<text x="21" y="273" text-anchor="start" font-size="29" fill="#f3efff" font-weight="600">9</text>
+<text x="420" y="270" text-anchor="end" font-size="13" fill="#b6adc9" font-weight="400">commits · 12 calendar months</text>
+<polyline points="22,341.0 58,341.0 94,341.0 130,341.0 166,341.0 202,291.0 238,341.0 274,341.0 310,341.0 346,341.0 382,341.0 418,334.8" fill="none" stroke="#aa91ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="198" y="287.0" width="8" height="8" rx="4" fill="#e1d4ff" stroke="none"/>
+<rect x="414" y="330.75" width="8" height="8" rx="4" fill="#e1d4ff" stroke="none"/>
+<text x="22" y="373" text-anchor="start" font-size="14" fill="#c7b9ff" font-weight="400">+838 lines</text>
+<text x="418" y="373" text-anchor="end" font-size="14" fill="#b6adc9" font-weight="400">−205 lines</text>
+<rect x="455" y="206" width="440" height="185" rx="11" fill="#100e1d" stroke="#362c50"/>
+<text x="475" y="235" text-anchor="start" font-size="16" fill="#d4c9f4" font-weight="600">Coding Streak</text>
+<text x="475" y="273" text-anchor="start" font-size="29" fill="#f3efff" font-weight="600">1 day</text>
+<text x="874" y="270" text-anchor="end" font-size="13" fill="#b6adc9" font-weight="400">current streak</text>
+<rect x="476.0" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="490.25" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="504.5" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="518.75" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="533.0" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="547.25" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="561.5" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="575.75" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="590.0" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="604.25" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="618.5" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="632.75" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="647.0" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="661.25" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="675.5" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="689.75" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="704.0" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="718.25" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="732.5" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="746.75" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="761.0" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="775.25" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="789.5" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="803.75" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="818.0" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="832.25" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="846.5" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
+<rect x="860.75" y="300" width="11" height="40" rx="3" fill="#aa91ff" stroke="none"/>
+<text x="476" y="373" text-anchor="start" font-size="14" fill="#b6adc9" font-weight="400">Last 28 days</text>
+<text x="873" y="373" text-anchor="end" font-size="14" fill="#f3efff" font-weight="500">Personal best · 2 days</text>
+</svg>
