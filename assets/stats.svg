@@ -79,8 +79,8 @@
 <rect x="803.75" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
 <rect x="818.0" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
 <rect x="832.25" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
-<rect x="846.5" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
-<rect x="860.75" y="300" width="11" height="40" rx="3" fill="#aa91ff" stroke="none"/>
+<rect x="846.5" y="300" width="11" height="40" rx="3" fill="#aa91ff" stroke="none"/>
+<rect x="860.75" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
 <text x="476" y="373" text-anchor="start" font-size="14" fill="#b6adc9" font-weight="400">Last 28 days</text>
 <text x="873" y="373" text-anchor="end" font-size="14" fill="#f3efff" font-weight="500">Personal best · 2 days</text>
 </svg>
