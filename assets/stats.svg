@@ -51,7 +51,7 @@
 <text x="418" y="373" text-anchor="end" font-size="14" fill="#b6adc9" font-weight="400">−205 lines</text>
 <rect x="455" y="206" width="440" height="185" rx="11" fill="#100e1d" stroke="#362c50"/>
 <text x="475" y="235" text-anchor="start" font-size="16" fill="#d4c9f4" font-weight="600">Coding Streak</text>
-<text x="475" y="273" text-anchor="start" font-size="29" fill="#f3efff" font-weight="600">1 day</text>
+<text x="475" y="273" text-anchor="start" font-size="29" fill="#f3efff" font-weight="600">0 days</text>
 <text x="874" y="270" text-anchor="end" font-size="13" fill="#b6adc9" font-weight="400">current streak</text>
 <rect x="476.0" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
 <rect x="490.25" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
@@ -78,8 +78,8 @@
 <rect x="789.5" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
 <rect x="803.75" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
 <rect x="818.0" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
-<rect x="832.25" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
-<rect x="846.5" y="300" width="11" height="40" rx="3" fill="#aa91ff" stroke="none"/>
+<rect x="832.25" y="300" width="11" height="40" rx="3" fill="#aa91ff" stroke="none"/>
+<rect x="846.5" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
 <rect x="860.75" y="300" width="11" height="40" rx="3" fill="#32294c" stroke="none"/>
 <text x="476" y="373" text-anchor="start" font-size="14" fill="#b6adc9" font-weight="400">Last 28 days</text>
 <text x="873" y="373" text-anchor="end" font-size="14" fill="#f3efff" font-weight="500">Personal best · 2 days</text>
